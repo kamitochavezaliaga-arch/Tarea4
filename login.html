@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Login | NovaBlog</title>
+
+    <!-- GOOGLE FONTS -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- FONT AWESOME -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <!-- SWEETALERT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+
+</head>
+
+<body class="auth-body">
+
+    <!-- BACKGROUND -->
+
+    <div class="auth-background"></div>
+
+    <!-- CONTAINER -->
+
+    <div class="auth-container">
+
+        <!-- LOGIN FORM -->
+
+        <form
+            id="loginForm"
+            class="auth-form"
+        >
+
+            <!-- LOGO -->
+
+            <div class="form-logo">
+
+                <i class="fa-solid fa-blog"></i>
+
+                <h2>NovaBlog</h2>
+
+            </div>
+
+            <!-- TITLE -->
+
+            <h1>
+                Bienvenido
+            </h1>
+
+            <p class="auth-description">
+
+                Inicia sesión para continuar
+                administrando tu blog premium.
+
+            </p>
+
+            <!-- EMAIL -->
+
+            <div class="input-group">
+
+                <label>
+                    Correo Electrónico
+                </label>
+
+                <div class="input-icon">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        placeholder="ejemplo@gmail.com"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="input-group">
+
+                <label>
+                    Contraseña
+                </label>
+
+                <div class="input-icon password-box">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        placeholder="********"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                    <!-- SHOW PASSWORD -->
+
+                    <span
+                        id="togglePassword"
+                        class="toggle-password"
+                    >
+
+                        <i class="fa-solid fa-eye"></i>
+
+                    </span>
+
+                </div>
+
+            </div>
+
+            <!-- REMEMBER -->
+
+            <div class="remember-box">
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        id="rememberMe"
+                    >
+
+                    Recordarme
+
+                </label>
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <button
+                type="submit"
+                class="auth-btn"
+            >
+
+                <i class="fa-solid fa-right-to-bracket"></i>
+
+                Ingresar
+
+            </button>
+
+            <!-- FOOTER -->
+
+            <div class="auth-footer">
+
+                <p>
+                    ¿No tienes cuenta?
+                </p>
+
+                <a href="register.html">
+
+                    Crear Cuenta
+
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <!-- JS -->
+
+    <script src="js/storage.js"></script>
+    <script src="js/auth.js"></script>
+
+    <!-- SHOW PASSWORD -->
+
+    <script>
+
+        const togglePassword =
+            document.getElementById(
+                "togglePassword"
+            );
+
+        const loginPassword =
+            document.getElementById(
+                "loginPassword"
+            );
+
+        togglePassword.addEventListener(
+            "click",
+            () => {
+
+                const type =
+                    loginPassword.getAttribute(
+                        "type"
+                    ) === "password"
+                    ? "text"
+                    : "password";
+
+                loginPassword.setAttribute(
+                    "type",
+                    type
+                );
+
+                togglePassword.innerHTML =
+                    type === "password"
+                    ? '<i class="fa-solid fa-eye"></i>'
+                    : '<i class="fa-solid fa-eye-slash"></i>';
+
+            }
+        );
+
+    </script>
+
+</body>
+
+</html>

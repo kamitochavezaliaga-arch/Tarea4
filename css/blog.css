@@ -1,0 +1,861 @@
+/* =========================
+   MAIN
+========================= */
+
+.main-container{
+
+    width:100%;
+
+    padding:120px 8%;
+
+}
+
+/* =========================
+   CREATE POST
+========================= */
+
+.create-post-section{
+
+    margin-bottom:120px;
+
+}
+
+/* =========================
+   FORM CARD
+========================= */
+
+.post-form{
+
+    width:100%;
+
+    max-width:900px;
+
+    margin:auto;
+
+    background:
+    linear-gradient(
+        145deg,
+        rgba(30,41,59,0.82),
+        rgba(15,23,42,0.95)
+    );
+
+    padding:45px;
+
+    border-radius:32px;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+    0 15px 45px rgba(0,0,0,0.35);
+
+    backdrop-filter:blur(18px);
+
+}
+
+/* =========================
+   INPUT GROUP
+========================= */
+
+.input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+    margin-bottom:26px;
+
+}
+
+/* =========================
+   LABELS
+========================= */
+
+.input-group label{
+
+    color:white;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+/* =========================
+   IMAGE OPTIONS
+========================= */
+
+.image-options{
+
+    display:flex;
+
+    gap:16px;
+
+    width:100%;
+
+    flex-wrap:wrap;
+
+}
+
+/* =========================
+   OPTION BUTTON
+========================= */
+
+.image-option{
+
+    flex:1;
+
+    min-width:180px;
+
+    height:65px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:
+    rgba(255,255,255,0.05);
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    font-size:15px;
+
+    transition:0.35s;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    border:1px solid rgba(255,255,255,0.06);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/* =========================
+   ICONS
+========================= */
+
+.image-option i{
+
+    font-size:16px;
+
+}
+
+/* =========================
+   SHINE EFFECT
+========================= */
+
+.image-option::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:100%;
+
+    height:100%;
+
+    background:
+    linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,0.15),
+        transparent
+    );
+
+    transition:0.7s;
+
+}
+
+/* =========================
+   SHINE HOVER
+========================= */
+
+.image-option:hover::before{
+
+    left:120%;
+
+}
+
+/* =========================
+   ACTIVE MODE
+========================= */
+
+.image-option.active{
+
+    background:
+    linear-gradient(
+        135deg,
+        #7c3aed,
+        #a855f7
+    );
+
+    border-color:
+    rgba(255,255,255,0.15);
+
+    box-shadow:
+    0 10px 30px rgba(124,58,237,0.35);
+
+}
+
+/* =========================
+   BUTTON HOVER
+========================= */
+
+.image-option:hover{
+
+    transform:translateY(-4px);
+
+}
+
+/* =========================
+   HIDDEN
+========================= */
+
+.hidden{
+
+    display:none;
+
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.post-form input,
+.post-form textarea{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:18px;
+
+    padding:18px 20px;
+
+    background:
+    rgba(255,255,255,0.06);
+
+    color:white;
+
+    font-size:15px;
+
+    transition:0.3s;
+
+}
+
+/* =========================
+   PLACEHOLDER
+========================= */
+
+.post-form input::placeholder,
+.post-form textarea::placeholder{
+
+    color:#94a3b8;
+
+}
+
+/* =========================
+   INPUT FOCUS
+========================= */
+
+.post-form input:focus,
+.post-form textarea:focus{
+
+    border:1px solid #7c3aed;
+
+    box-shadow:
+    0 0 25px rgba(124,58,237,0.25);
+
+}
+
+/* =========================
+   TEXTAREA
+========================= */
+
+.post-form textarea{
+
+    min-height:220px;
+
+    resize:none;
+
+}
+
+/* =========================
+   FILE INPUT
+========================= */
+
+input[type="file"]{
+
+    width:100%;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    cursor:pointer;
+
+    border:2px dashed #7c3aed;
+
+    background:
+    rgba(255,255,255,0.04);
+
+    color:white;
+
+    transition:0.3s;
+
+}
+
+/* =========================
+   FILE INPUT HOVER
+========================= */
+
+input[type="file"]:hover{
+
+    border-color:#a855f7;
+
+    background:
+    rgba(124,58,237,0.08);
+
+}
+
+/* =========================
+   FILE BUTTON
+========================= */
+
+input[type="file"]::file-selector-button{
+
+    background:
+    linear-gradient(
+        135deg,
+        #7c3aed,
+        #a855f7
+    );
+
+    border:none;
+
+    color:white;
+
+    padding:12px 18px;
+
+    border-radius:12px;
+
+    margin-right:14px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    font-weight:600;
+
+}
+
+/* =========================
+   FILE BUTTON HOVER
+========================= */
+
+input[type="file"]::file-selector-button:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.publish-btn{
+
+    margin-top:15px;
+
+    padding:18px 30px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+    color:white;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.35s;
+
+    font-size:16px;
+
+}
+
+/* =========================
+   BUTTON HOVER
+========================= */
+
+.publish-btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 10px 30px rgba(124,58,237,0.4);
+
+}
+
+/* =========================
+   POSTS GRID
+========================= */
+
+.posts-container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(340px,1fr));
+
+    gap:35px;
+
+}
+
+/* =========================
+   POST CARD
+========================= */
+
+.post-card{
+
+    background:
+    linear-gradient(
+        145deg,
+        rgba(30,41,59,0.82),
+        rgba(15,23,42,0.95)
+    );
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    transition:0.4s;
+
+    box-shadow:
+    0 10px 35px rgba(0,0,0,0.3);
+
+    position:relative;
+
+}
+
+/* =========================
+   CARD HOVER
+========================= */
+
+.post-card:hover{
+
+    transform:
+    translateY(-12px);
+
+    box-shadow:
+    0 15px 40px rgba(124,58,237,0.25);
+
+}
+
+/* =========================
+   CARD IMAGE
+========================= */
+
+.post-card img{
+
+    width:100%;
+
+    height:260px;
+
+    object-fit:cover;
+
+    object-position:center;
+
+    transition:0.5s;
+
+    display:block;
+
+    /* mejora visual */
+
+    image-rendering:auto;
+
+    filter:
+    contrast(1.08)
+    saturate(1.15)
+    brightness(1.03);
+
+}
+
+/* =========================
+   IMAGE HOVER
+========================= */
+
+.post-card:hover img{
+
+    transform:scale(1.06);
+
+}
+
+/* =========================
+   CARD CONTENT
+========================= */
+
+.post-content{
+
+    padding:28px;
+
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.post-content h3{
+
+    font-size:1.5rem;
+
+    margin-bottom:14px;
+
+    line-height:1.4;
+
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.post-content p{
+
+    color:var(--gray);
+
+    margin-bottom:24px;
+
+    line-height:1.8;
+
+}
+
+/* =========================
+   META
+========================= */
+
+.post-meta{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+    color:var(--gray);
+
+    font-size:14px;
+
+    gap:10px;
+
+    flex-wrap:wrap;
+
+}
+
+/* =========================
+   ACTIONS
+========================= */
+
+.post-actions{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.post-actions button,
+.post-actions a{
+
+    flex:1;
+
+    padding:13px;
+
+    border:none;
+
+    border-radius:14px;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:0.3s;
+
+}
+
+/* =========================
+   VIEW
+========================= */
+
+.view-btn{
+
+    background:#334155;
+
+    color:white;
+
+}
+
+/* =========================
+   EDIT
+========================= */
+
+.edit-btn{
+
+    background:#7c3aed;
+
+    color:white;
+
+}
+
+/* =========================
+   DELETE
+========================= */
+
+.delete-btn{
+
+    background:#ef4444;
+
+    color:white;
+
+}
+
+/* =========================
+   ACTION HOVER
+========================= */
+
+.post-actions button:hover,
+.post-actions a:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* =========================
+   EMPTY POSTS
+========================= */
+
+.empty-posts{
+
+    width:100%;
+
+    padding:80px 20px;
+
+    text-align:center;
+
+    background:
+    rgba(255,255,255,0.03);
+
+    border-radius:28px;
+
+    border:1px solid rgba(255,255,255,0.06);
+
+}
+
+.empty-posts i{
+
+    font-size:70px;
+
+    color:#7c3aed;
+
+    margin-bottom:20px;
+
+}
+
+.empty-posts h2{
+
+    font-size:2rem;
+
+    margin-bottom:10px;
+
+}
+
+.empty-posts p{
+
+    color:#94a3b8;
+
+}
+
+/* =========================
+   POST DETAIL PAGE
+========================= */
+
+.post-detail-page{
+
+    width:100%;
+
+    min-height:100vh;
+
+    padding:140px 8%;
+
+}
+
+/* =========================
+   DETAIL CONTAINER
+========================= */
+
+.post-detail-container{
+
+    max-width:1000px;
+
+    margin:auto;
+
+}
+
+/* =========================
+   DETAIL CARD
+========================= */
+
+.post-detail{
+
+    background:
+    linear-gradient(
+        145deg,
+        rgba(30,41,59,0.82),
+        rgba(15,23,42,0.95)
+    );
+
+    padding:45px;
+
+    border-radius:34px;
+
+    box-shadow:
+    0 15px 45px rgba(0,0,0,0.35);
+
+}
+
+/* =========================
+   DETAIL IMAGE
+========================= */
+
+.post-detail img{
+
+    width:100%;
+
+    border-radius:24px;
+
+    margin-bottom:30px;
+
+    max-height:500px;
+
+    object-fit:cover;
+
+    object-position:center;
+
+    display:block;
+
+    filter:
+    contrast(1.08)
+    saturate(1.15)
+    brightness(1.03);
+
+}
+
+/* =========================
+   DETAIL TITLE
+========================= */
+
+.post-detail h1{
+
+    font-size:3rem;
+
+    margin-bottom:25px;
+
+    line-height:1.2;
+
+}
+
+/* =========================
+   DETAIL CONTENT
+========================= */
+
+.post-detail p{
+
+    color:var(--gray);
+
+    line-height:2;
+
+    font-size:17px;
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .post-form{
+
+        padding:30px;
+
+    }
+
+    .image-options{
+
+        flex-direction:column;
+
+    }
+
+    .image-option{
+
+        width:100%;
+
+    }
+
+    .post-actions{
+
+        flex-direction:column;
+
+    }
+
+    .post-detail h1{
+
+        font-size:2rem;
+
+    }
+
+    .post-card img{
+
+        height:220px;
+
+    }
+
+}

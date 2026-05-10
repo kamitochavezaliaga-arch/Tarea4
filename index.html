@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8" />
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    />
+
+    <title>NovaBlog | Blog Profesional</title>
+
+    <link rel="icon" href="favicon.ico">
+
+    <!-- ================= GOOGLE FONTS ================= -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- ================= FONT AWESOME ================= -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- ================= AOS ================= -->
+
+    <link rel="stylesheet"
+        href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+    <!-- ================= SWEETALERT ================= -->
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- ================= CSS ================= -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/blog.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <img
+                src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png"
+                alt="Logo"
+                class="logo-img"
+            >
+
+            <h2>NovaBlog</h2>
+
+        </div>
+
+        <nav>
+
+            <a href="#home">Inicio</a>
+            <a href="#posts">Publicaciones</a>
+
+            <button id="logoutBtn">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Cerrar Sesión
+
+            </button>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero" id="home">
+
+        <div class="overlay"></div>
+
+        <div
+            class="hero-content"
+            data-aos="zoom-in"
+        >
+
+            <span>Blog Profesional</span>
+
+            <h1>
+
+                Comparte tus ideas
+                <br>
+                con el mundo
+
+            </h1>
+
+            <p>
+
+                Plataforma moderna con autenticación,
+                CRUD completo y persistencia local.
+
+            </p>
+
+            <a href="#createPost" class="hero-btn">
+
+                Crear Publicación
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="main-container">
+
+        <!-- ================= CREATE POST ================= -->
+
+        <section
+            class="create-post-section"
+            id="createPost"
+        >
+
+            <div
+                class="section-title"
+                data-aos="fade-up"
+            >
+
+                <span>Administrador</span>
+
+                <h2>
+                    Crear Nueva Publicación
+                </h2>
+
+            </div>
+
+            <form
+                id="postForm"
+                class="post-form"
+                data-aos="fade-up"
+                data-aos-delay="200"
+            >
+
+                <!-- TITLE -->
+
+                <div class="input-group">
+
+                    <label>
+                        Título del Post
+                    </label>
+
+                    <input
+                        type="text"
+                        id="title"
+                        placeholder="Ingresa un título impactante"
+                        required
+                    >
+
+                </div>
+<!-- =========================
+     IMAGE MODE SELECTOR
+========================= -->
+
+<div class="input-group">
+
+    <label>Método de Imagen</label>
+
+    <div class="image-options">
+
+        <button
+            type="button"
+            class="image-option active"
+            id="urlModeBtn"
+        >
+
+            <i class="fa-solid fa-link"></i>
+            URL
+
+        </button>
+
+        <button
+            type="button"
+            class="image-option"
+            id="localModeBtn"
+        >
+
+            <i class="fa-solid fa-image"></i>
+            Local
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- =========================
+     URL INPUT
+========================= -->
+
+<div
+    class="input-group"
+    id="urlInputGroup"
+>
+
+    <label>Imagen mediante URL</label>
+
+    <input
+        type="text"
+        id="image"
+        placeholder="https://images.unsplash.com/..."
+    >
+
+</div>
+
+<!-- =========================
+     LOCAL INPUT
+========================= -->
+
+<div
+    class="input-group hidden"
+    id="localInputGroup"
+>
+
+    <label>Subir Imagen Local</label>
+
+    <input
+        type="file"
+        id="imageFile"
+        accept="image/*"
+    >
+
+</div>
+
+                <!-- CONTENT -->
+
+                <div class="input-group">
+
+                    <label>
+                        Contenido
+                    </label>
+
+                    <textarea
+                        id="content"
+                        placeholder="Escribe el contenido de tu publicación..."
+                        required
+                    ></textarea>
+
+                </div>
+
+                <!-- BUTTON -->
+
+                <button
+                    type="submit"
+                    class="publish-btn"
+                >
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                    Publicar Ahora
+
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- ================= POSTS ================= -->
+
+        <section
+            class="posts-section"
+            id="posts"
+        >
+
+            <div
+                class="section-title"
+                data-aos="fade-up"
+            >
+
+                <span>Contenido</span>
+
+                <h2>
+                    Últimas Publicaciones
+                </h2>
+
+            </div>
+
+            <div
+                class="posts-container"
+                id="postsContainer"
+            >
+
+                <!-- POSTS DINÁMICOS -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <h3>NovaBlog</h3>
+
+        <p>
+
+            Proyecto desarrollado con
+            HTML, CSS, JavaScript y LocalStorage.
+
+        </p>
+
+        <div class="socials">
+
+            <a href="#">
+
+                <i class="fab fa-github"></i>
+
+            </a>
+
+            <a href="#">
+
+                <i class="fab fa-linkedin"></i>
+
+            </a>
+
+            <a href="#">
+
+                <i class="fab fa-instagram"></i>
+
+            </a>
+
+        </div>
+
+    </footer>
+
+    <!-- ================= AOS ================= -->
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+
+        AOS.init({
+
+            duration: 1000,
+            once: true
+
+        });
+
+    </script>
+
+    <!-- ================= JS ================= -->
+
+    <script src="js/storage.js"></script>
+
+    <script src="js/auth.js"></script>
+
+    <script src="js/blog.js"></script>
+
+    <script src="js/app.js"></script>
+
+    <script src="js/ui.js"></script>
+
+</body>
+
+</html>
