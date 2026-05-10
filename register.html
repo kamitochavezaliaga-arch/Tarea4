@@ -4,213 +4,84 @@
 <head>
 
     <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Registro | NovaBlog</title>
 
-    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link rel="preconnect"
-        href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="preconnect"
-        href="https://fonts.gstatic.com"
-        crossorigin>
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet"
-    >
-
-    <!-- Icons -->
-
-    <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-    >
-
-    <!-- SweetAlert -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-    <!-- CSS -->
-
     <link rel="stylesheet" href="css/style.css">
-
     <link rel="stylesheet" href="css/auth.css">
 
 </head>
 
 <body class="auth-body">
 
-    <!-- BACKGROUND -->
-
     <div class="auth-background"></div>
-
-    <!-- CONTAINER -->
 
     <div class="auth-container">
 
-        <form
-            id="registerForm"
-            class="auth-form"
-        >
+        <form id="registerForm" class="auth-form">
 
             <!-- LOGO -->
-
             <div class="form-logo">
-
                 <i class="fa-solid fa-blog"></i>
-
                 <h2>NovaBlog</h2>
-
             </div>
 
-            <!-- TITLE -->
-
             <h1>Crear Cuenta</h1>
-
-            <p>
-                Regístrate para comenzar a publicar contenido.
-            </p>
+            <p>Regístrate para comenzar a publicar contenido.</p>
 
             <!-- NAME -->
-
             <div class="input-group">
-
-                <label>
-
-                    Nombre Completo
-
-                </label>
-
+                <label>Nombre Completo</label>
                 <div class="input-icon">
-
                     <i class="fa-solid fa-user"></i>
-
-                    <input
-                        type="text"
-                        id="registerName"
-                        placeholder="Tu nombre completo"
-                        autocomplete="off"
-                        required
-                    >
-
+                    <input type="text" id="registerName" required>
                 </div>
-
             </div>
 
             <!-- EMAIL -->
-
             <div class="input-group">
-
-                <label>
-
-                    Correo Electrónico
-
-                </label>
-
+                <label>Correo Electrónico</label>
                 <div class="input-icon">
-
                     <i class="fa-solid fa-envelope"></i>
-
-                    <input
-                        type="email"
-                        id="registerEmail"
-                        placeholder="ejemplo@gmail.com"
-                        autocomplete="off"
-                        required
-                    >
-
+                    <input type="email" id="registerEmail" required>
                 </div>
-
             </div>
 
-                    <!-- PASSWORD -->
-
+            <!-- PASSWORD -->
             <div class="input-group">
-
-                <label>Contraseña Segura</label>
-
+                <label>Contraseña</label>
                 <div class="input-icon">
-
                     <i class="fa-solid fa-lock"></i>
-
-                    <input
-                        type="password"
-                        id="registerPassword"
-                        placeholder="********"
-                        required
-                    >
-
+                    <input type="password" id="registerPassword" required>
                 </div>
-
-                <!-- PASSWORD STRENGTH -->
-
-                <div class="password-strength">
-                    <div id="strengthBar" class="strength-bar"></div>
-                </div>
-
-                <span id="strengthText" class="strength-text">
-                    Ingresa una contraseña segura
-                </span>
-
-                <!-- REQUIREMENTS -->
-
-                <ul class="password-rules">
-
-                    <li id="ruleLength"><i class="fa-solid fa-circle"></i> Mínimo 8 caracteres</li>
-                    <li id="ruleUpper"><i class="fa-solid fa-circle"></i> Una letra mayúscula</li>
-                    <li id="ruleLower"><i class="fa-solid fa-circle"></i> Una letra minúscula</li>
-                    <li id="ruleNumber"><i class="fa-solid fa-circle"></i> Un número</li>
-                    <li id="ruleSpecial"><i class="fa-solid fa-circle"></i> Un carácter especial</li>
-
-                </ul>
-
             </div>
+
             <!-- BUTTON -->
-
-            <button
-                type="submit"
-                class="auth-btn"
-            >
-
+            <button type="submit" class="auth-btn">
                 <i class="fa-solid fa-user-plus"></i>
-
                 Registrarse
-
             </button>
 
-            <!-- FOOTER -->
-
             <div class="auth-footer">
-
-                <p>
-
-                    ¿Ya tienes cuenta?
-
-                </p>
-
-                <a href="login.html">
-
-                    Iniciar Sesión
-
-                </a>
-
+                <p>¿Ya tienes cuenta?</p>
+                <a href="login.html">Iniciar Sesión</a>
             </div>
 
         </form>
 
     </div>
 
-    <!-- JS -->
-
     <script src="js/storage.js"></script>
-
     <script src="js/auth.js"></script>
 
 </body>
